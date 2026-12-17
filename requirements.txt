@@ -1,0 +1,9 @@
+PySide6
+onnxruntime
+numpy
+librosa
+sounddevice
+av
+imageio-ffmpeg
+torch
+torchaudio
